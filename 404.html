@@ -1,1 +1,39 @@
-<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Страница не найдена | Сергей Грицков, медиатор</title><meta name="description" content="Такой страницы нет."><meta name="robots" content="noindex"><meta property="og:title" content="Страница не найдена | Сергей Грицков, медиатор"><meta property="og:description" content="Такой страницы нет."><meta property="og:type" content="website"><meta property="og:url" content="https://mediatio.pro/404/"><meta property="og:locale" content="ru_BY"><meta property="og:image" content="https://mediatio.pro/og.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><style>@font-face{font-family:nbrb;src:url(/fonts/nbrb.woff2) format("woff2"),url(/fonts/nbrb.woff) format("woff");unicode-range:U+E901,U+42,U+59,U+4E;font-display:swap}</style><link rel="stylesheet" href="/_astro/Layout.CGYGgnkD.css"></head><body><a class="skip" href="#main">К содержанию</a><main id="main"><header><a class="logo" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke-width="15"><path d="M15 88V46a17.500 17.500 0 0 1 35 0V88" stroke="#527a67"></path><path d="M50 88V46a17.500 17.500 0 0 1 35 0V88" stroke="#2f3b34"></path></g></svg><span>Сергей Грицков<small>медиатор онлайн</small></span></a><nav aria-label="Меню"><a class="wide" href="/#help">С чем помогаю</a><a class="wide" href="/#how">Как проходит</a><a href="/#price">Цена</a><a href="/#faq">Вопросы</a><a href="/blog/">Блог</a><a href="/#zapis">Контакты</a></nav></header><div class="b"><article class="i page" style="margin-left:max(0px,calc((100% - 1160px)/2))"><h1>Страница не найдена</h1><p class="lead">Возможно, адрес набран с ошибкой или страницу убрали.</p><p><a class="btn" href="/">На главную</a></p></article></div></main><footer><div class="i"><span>Сергей Грицков, медиатор</span><a href="/blog/">Блог</a><a href="/svidetelstvo/">Свидетельство</a><a href="/privacy/">Персональные данные</a><a href="/cookie/">Файлы cookie</a></div></footer></body></html>
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Страница не найдена | Сергей Грицков, медиатор</title><meta name="description" content="Такой страницы нет."><meta name="robots" content="noindex"><meta property="og:title" content="Страница не найдена | Сергей Грицков, медиатор"><meta property="og:description" content="Такой страницы нет."><meta property="og:type" content="website"><meta property="og:url" content="https://mediatio.pro/404/"><meta property="og:locale" content="ru_BY"><meta property="og:image" content="https://mediatio.pro/og.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><style>@font-face{font-family:nbrb;src:url(/fonts/nbrb.woff2) format("woff2"),url(/fonts/nbrb.woff) format("woff");unicode-range:U+E901,U+42,U+59,U+4E;font-display:swap}</style><link rel="stylesheet" href="/_astro/Layout.CvVxNxkv.css"></head><body><a class="skip" href="#main">К содержанию</a><main id="main"><header><a class="logo" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke-width="15"><path d="M15 88V46a17.500 17.500 0 0 1 35 0V88" stroke="#527a67"></path><path d="M50 88V46a17.500 17.500 0 0 1 35 0V88" stroke="#2f3b34"></path></g></svg><span>Сергей Грицков<small>медиатор онлайн</small></span></a><nav aria-label="Меню"><a class="wide" href="/#help">С чем помогаю</a><a class="wide" href="/#how">Как проходит</a><a href="/#price">Цена</a><a href="/#faq">Вопросы</a><a href="/blog/">Блог</a><a href="/#zapis">Контакты</a></nav></header><div class="b"><article class="i page" style="margin-left:max(0px,calc((100% - 1160px)/2))"><h1>Страница не найдена</h1><p class="lead">Возможно, адрес набран с ошибкой или страницу убрали.</p><p><a class="btn" href="/">На главную</a></p></article></div></main><footer><div class="i"><span>Сергей Грицков, медиатор</span><a href="/blog/">Блог</a><a href="/svidetelstvo/">Свидетельство</a><a href="/privacy/">Персональные данные</a><a href="/cookie/">Файлы cookie</a></div></footer><script>(function(){const id = 0;
+const tag = "";
+
+(() => {
+  const KEY = 'soglasie', NOM = 'nomer', box = document.getElementById('soglasie');
+  const get = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
+  const put = (k, v) => { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch {} };
+  const da = () => { const [v, t] = (get(KEY) || '').split('|'); return v && Date.now() - t < 31536e6 ? v === 'da' : null; }; // ответ помним год
+  let nomer = '';
+  const start = () => {
+    nomer = get(NOM) || String(10000 + Math.floor(Math.random() * 90000)); put(NOM, nomer);
+    window.ym = window.ym || function () { (window.ym.a = window.ym.a || []).push(arguments); }; window.ym.l = +new Date();
+    const s = document.createElement('script'); s.async = true; s.src = tag; document.head.append(s);
+    window.ym(id, 'init', { clickmap: false, webvisor: false, trackLinks: true, accurateTrackBounce: true, params: { nomer } });
+  };
+  const stop = () => {
+    put(NOM, null); nomer = '';
+    for (const c of document.cookie.split('; ')) if (c.startsWith('_ym')) for (const d of ['', '; domain=.' + location.hostname]) document.cookie = c.split('=')[0] + '=; max-age=0; path=/' + d;
+    try { for (const k of Object.keys(localStorage)) if (k.startsWith('_ym')) localStorage.removeItem(k); } catch {}
+  };
+  if (id) {
+    const old = da(); if (old) start(); else if (old === null && box) box.hidden = false;
+    addEventListener('click', (e) => {
+      const b = e.target.closest('[data-soglasie]'); if (!b) return;
+      const v = b.dataset.soglasie, was = da(); put(KEY, v + '|' + Date.now()); if (box) box.hidden = true;
+      if (v === 'da') { if (!nomer) start(); } else { stop(); if (was) location.reload(); }
+      const o = document.getElementById('soglasie-otvet'); if (o) o.textContent = v === 'da' ? 'Сейчас счётчик включён.' : 'Сейчас счётчик выключен.';
+    });
+    const o = document.getElementById('soglasie-otvet'); if (o) o.textContent = old ? 'Сейчас счётчик включён.' : 'Сейчас счётчик выключен.';
+  }
+  const kind = (h) => /calendar\.google|calendar\.app/.test(h) ? 'zapis' : /t\.me\/griphf/.test(h) ? 'telegram' : /wa\.me/.test(h) ? 'whatsapp' : /^viber:/.test(h) ? 'viber' : /^tel:/.test(h) ? 'zvonok' : /^mailto:/.test(h) ? 'pochta' : /instagram\.com/.test(h) ? 'instagram' : /\.vcf$/.test(h) ? 'kontakt' : '';
+  addEventListener('click', (e) => {
+    const a = e.target.closest('a[href]'); if (!a) return;
+    const k = kind(a.href);
+    if (k === 'telegram' || k === 'whatsapp') { const u = new URL(a.href); u.searchParams.set('text', 'Здравствуйте! Пишу вам с сайта mediatio.pro.' + (nomer ? ' Номер обращения: ' + nomer + '.' : '') + '\n\n'); a.href = u.href.replace(/\+/g, '%20'); }
+    if (k && nomer) window.ym(id, 'reachGoal', k, { klik: { [k]: new Date().toISOString().slice(0, 16) + 'Z ' + nomer } });
+  }, true);
+})();
+})();</script></body></html>
